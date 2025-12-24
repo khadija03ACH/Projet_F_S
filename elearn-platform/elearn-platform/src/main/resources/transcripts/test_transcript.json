@@ -1,0 +1,8 @@
+[
+  { "start": 0.0, "end": 7.0, "text": "If you're building the next viral video app, you don't want to get bogged down building a video player from scratch." },
+  { "start": 7.0, "end": 18.0, "text": "When you need to display a video in your app, the video_player package can handle it all with a few lines of code. First, create a video player controller variable." },
+  { "start": 18.0, "end": 32.0, "text": "With initState, instantiate the controller, give it the source of your video, and initialize it. Then call setState to show the first frame of the video since you don't want to just show a blank video placeholder." },
+  { "start": 32.0, "end": 48.0, "text": "In your build method, add an aspect ratio widget that matches the aspect ratio of your video. The video controller will tell you at controller.value.aspectRatio. Then create a video player and pass it the controller." },
+  { "start": 48.0, "end": 66.0, "text": "Now you can use the controller to interact with the video. For example, you can play, pause, seek, and check the player's current status. Finally, don't forget to clean up and dispose of the video controller in your widget's dispose method." },
+  { "start": 66.0, "end": 86.0, "text": "You now have a fully functional video player in your Flutter app. video_player also supports other features too, like displaying subtitles and adjusting playback speed. Next time you need to add a video to your Flutter app, hit Play on video_player. For more info on video_player and all the other packages, head to pub.dev." }
+]
